@@ -645,8 +645,14 @@
   position: static;
 }
 
-.social_footer.dex {
+.social_footer.dext {
   background-image: url('../images/dextools.svg');
+  background-size: 65%;
+  position: static;
+}
+
+.social_footer.dexs {
+  background-image: url('../images/dexscreener.svg');
   background-size: 65%;
   position: static;
 }
